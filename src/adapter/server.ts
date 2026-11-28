@@ -85,7 +85,7 @@ class Server {
                 }
                 const layer = stack[index++];
                 if (!layer) {
-                    if (!rawRes.headersSent && !res.headersSent) {
+                    if (!rawRes.headersSent && !res.headersSent && !rawRes.writableEnded && !res.writableEnded && !rawRes.__ended && !res.__ended) {
                         utils.defer(done, err);
                     }
                     return;
