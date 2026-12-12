@@ -1,6 +1,6 @@
 {
     "name": "@ostro/server",
-    "version": "2.0.0-alpha.5",
+    "version": "2.0.0",
     "description": "Server module for OstroJS",
     "main": "server.js",
     "types": ".typed/server.d.ts",
@@ -23,8 +23,8 @@
         "lint:check": "tsc --noEmit"
     },
     "dependencies": {
-        "@ostro/contracts": "^2.0.0-alpha.6",
-        "@ostro/support": "^2.0.0-alpha.4",
+        "@ostro/contracts": "^2.0.0",
+        "@ostro/support": "^2.0.0",
         "finalhandler": "^1.3.1"
     },
     "engines": {
@@ -47,7 +47,7 @@
     },
     "homepage": "https://github.com/ostrojs/server#readme",
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
